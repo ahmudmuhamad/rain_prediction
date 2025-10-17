@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/663328745501822923/bc1ef5c69f4f4cbda23364e7ab4083eb/artifacts
+end_time: 1760625662556
+entry_point_name: ''
+experiment_id: '663328745501822923'
+lifecycle_stage: active
+run_id: bc1ef5c69f4f4cbda23364e7ab4083eb
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760625570309
+status: 3
+tags: []
+user_id: Future

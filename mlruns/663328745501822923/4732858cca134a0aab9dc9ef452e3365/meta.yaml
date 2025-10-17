@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/663328745501822923/4732858cca134a0aab9dc9ef452e3365/artifacts
+end_time: 1760625768734
+entry_point_name: ''
+experiment_id: '663328745501822923'
+lifecycle_stage: active
+run_id: 4732858cca134a0aab9dc9ef452e3365
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760625708469
+status: 3
+tags: []
+user_id: Future

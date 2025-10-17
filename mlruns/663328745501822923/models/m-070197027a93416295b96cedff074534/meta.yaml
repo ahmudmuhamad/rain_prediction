@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/663328745501822923/models/m-070197027a93416295b96cedff074534/artifacts
+creation_timestamp: 1760625704012
+experiment_id: '663328745501822923'
+last_updated_timestamp: 1760625708387
+model_id: m-070197027a93416295b96cedff074534
+model_type: ''
+name: Gradient Boosting_pipeline
+source_run_id: bf9a0b0f9dda476388f10584238742a0
+status: 2
+status_message: null

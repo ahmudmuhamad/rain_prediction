@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/663328745501822923/models/m-b62bb6a9fe2a42759812d55e60fa5755/artifacts
+creation_timestamp: 1760625563422
+experiment_id: '663328745501822923'
+last_updated_timestamp: 1760625570211
+model_id: m-b62bb6a9fe2a42759812d55e60fa5755
+model_type: ''
+name: Logistic Regression_pipeline
+source_run_id: 049f5cbff3424da3a8a869c9f044e187
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/663328745501822923/049f5cbff3424da3a8a869c9f044e187/artifacts
+end_time: 1760625570240
+entry_point_name: ''
+experiment_id: '663328745501822923'
+lifecycle_stage: active
+run_id: 049f5cbff3424da3a8a869c9f044e187
+run_name: Logistic Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760625561980
+status: 3
+tags: []
+user_id: Future
